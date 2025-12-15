@@ -1,0 +1,321 @@
+/* =================================================================
+// BASE & THEME VARIABLES (Mirroring style.css for initial look)
+// ================================================================= */
+:root {
+    /* Default Devotional Theme Colors */
+    --primary-color: #ff9100; /* Bright Orange/Saffron */
+    --secondary-color: #e65100; /* Deep Orange */
+    
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-light: #f0f0f0;
+    
+    /* New variable for dynamic background */
+    --background-gradient: radial-gradient(circle at top right, #331a00 0%, #000000 100%);
+}
+html {
+    height: 100%; 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f12; /* Dark background */
+    color: var(--text-light);
+    overflow-x: hidden;
+    transition: color 0.3s ease; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.background-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: var(--background-gradient);
+    z-index: -1;
+    transition: background 0.5s ease; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    flex-grow: 1; 
+}
+
+/* =================================================================
+// HEADER STYLES (Adapted from index.html)
+// ================================================================= */
+
+.page-header {
+    margin-bottom: 40px; 
+    padding-top: 20px;
+}
+
+.header-flex-container {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 20px; 
+}
+
+.header-logo-section {
+    flex-shrink: 0; 
+    text-align: left; 
+}
+
+.header-spacer {
+    flex-grow: 1; 
+    min-width: 50px; 
+}
+
+.logo {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    margin: 0;
+}
+.logo span {
+    color: var(--text-light);
+}
+.subtitle {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-top: 5px;
+    opacity: 0.8;
+}
+
+/* Navigation Links */
+.hotel-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-light);
+    padding: 10px 15px;
+    border: 2px solid var(--glass-border);
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* =================================================================
+// MAIN CONTENT STYLES
+// ================================================================= */
+
+.hotel-main-content {
+    padding: 20px 0;
+}
+
+.main-title {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.main-intro {
+    text-align: center;
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.hotel-category-section {
+    margin-bottom: 50px;
+    padding: 20px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hotel-category-section h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.hotel-category-section i {
+    margin-right: 10px;
+}
+
+/* =================================================================
+// HOTEL GRID AND CARD STYLES (The requested rectangular box)
+// ================================================================= */
+
+.hotel-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.hotel-card {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid var(--primary-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+    line-height: 1.6;
+}
+
+.hotel-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    border-left-color: var(--secondary-color);
+}
+
+.hotel-card h4 {
+    color: var(--text-light);
+    font-size: 1.4rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hotel-address, .hotel-contact, .hotel-feature {
+    font-size: 0.95rem;
+    margin: 5px 0;
+    color: var(--text-light);
+    opacity: 0.9;
+}
+
+.hotel-address i, .hotel-contact i {
+    color: var(--secondary-color);
+    margin-right: 8px;
+    width: 15px; /* Alignment */
+    text-align: center;
+}
+
+.hotel-feature {
+    font-style: italic;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+/* =================================================================
+// CATEGORY FILTER BUTTONS (Reusing dest-selector styles)
+// ================================================================= */
+.dest-selector {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dest-btn {
+    background: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.dest-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.dest-btn.active {
+    background: var(--primary-color);
+    color: black;
+    border-color: var(--primary-color);
+}
+
+/* Utility Class */
+.hidden {
+    display: none;
+}
+
+/* =================================================================
+// FOOTER STYLES (Adapted from index.html)
+// ================================================================= */
+.page-footer {
+    padding: 30px 20px;
+    margin-top: 50px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.03); 
+    border-top: 1px solid var(--glass-border);
+    color: var(--text-light);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+.page-footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.social-links a {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--secondary-color);
+}
+
+
+/* =================================================================
+// RESPONSIVENESS
+// ================================================================= */
+@media (max-width: 900px) {
+    .hotel-grid {
+        grid-template-columns: 1fr; /* Stack cards vertically */
+    }
+    .header-flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .hotel-nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+    .nav-link {
+        width: 100%;
+        text-align: center;
+    }
+    .main-title {
+        font-size: 1.8rem;
+    }
+}
+@media (max-width: 600px) {
+    .page-footer .footer-content {
+        flex-direction: column;
+    }
+    .page-footer p {
+        margin-bottom: 15px;
+    }
+    .social-links a {
+        margin: 0 10px; 
+    }
+}

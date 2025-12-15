@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wayfare - Luxurious Hotels</title>
+    <link rel="stylesheet" href="hotels-style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="container">
+        <header class="page-header">
+            <div class="header-flex-container">
+                <div class="header-logo-section">
+                    <h1 class="logo">Wayfare<span>.</span></h1>
+                    <p class="subtitle">Explore Our Luxurious Hotel Portfolio</p>
+                </div>
+
+                <nav class="hotel-nav">
+                    <a href="index.html" class="nav-link"><i class="fa fa-home"></i> Back to Planner</a>
+                    <a href="#" class="nav-link theme-selector" data-theme="romantic"><i class="fa fa-heart"></i> Romantic Theme</a>
+                    <a href="#" class="nav-link theme-selector" data-theme="devotional"><i class="fa fa-om"></i> Devotional Theme</a>
+                </nav>
+
+                <div class="header-spacer"></div>
+            </div>
+        </header>
+
+        <main class="hotel-main-content">
+            <h2 class="main-title">Explore Our Luxurious Hotel Partners</h2>
+            <p class="main-intro">We've hand-picked the finest 4 and 5-star accommodations located near our top travel destinations. Choose your category below.</p>
+
+            <div id="category-filter" class="dest-selector">
+                </div>
+
+            <section id="devotional-hotels" class="hotel-category-section active">
+                <h3><i class="fa fa-star"></i> Devotional Destinations - Luxury Stays</h3>
+                <div class="hotel-grid">
+                    <div class="hotel-card" data-city="Amritsar">
+                        <h4>Hyatt Regency Amritsar Hotel & Spa</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> MBM Farms, G.T. Road, **Amritsar**, Punjab, India.</p>
+                        <p class="hotel-feature">Near **Golden Temple** (Key Feature)</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** +91 183 525 1234</p>
+                    </div>
+
+                    <div class="hotel-card" data-city="Udaipur">
+                        <h4>Taj Lake Palace</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> P.O Box No. 5, Lake Pichola, **Udaipur**, Rajasthan, India.</p>
+                        <p class="hotel-feature">Near **Lake Pichola** (Devotional/Romantic Feature)</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** +91 2942428800</p>
+                    </div>
+
+                    <div class="hotel-card" data-city="Varanasi">
+                        <h4>PEARL COURTYARD</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> D-47 /200 - B, GODOWLIA, **Varanasi**, Uttar Pradesh, India.</p>
+                        <p class="hotel-feature">Near **Dashashwamedh Ghat** (0.79 km)</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** Not explicitly listed (Book via travel sites)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="romantic-hotels" class="hotel-category-section hidden">
+                <h3><i class="fa fa-heart"></i> Romantic Getaways - Luxury Stays</h3>
+                <div class="hotel-grid">
+                    <div class="hotel-card" data-city="Paris">
+                        <h4>Hôtel 7 Eiffel Paris (4-Star)</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> 17 bis rue Amélie 75007, **Paris**, France.</p>
+                        <p class="hotel-feature">Near **Eiffel Tower** (Left Bank)</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** +33 (0)1 45 55 10 01</p>
+                    </div>
+
+                    <div class="hotel-card" data-city="Santorini">
+                        <h4>The Saint Hotel, Oia</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> Oia, 84702, **Santorini**, Greece.</p>
+                        <p class="hotel-feature">Near **Oia Caldera** (Sunset Views)</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** +30 2286072473</p>
+                    </div>
+
+                    <div class="hotel-card" data-city="Udaipur">
+                        <h4>The Leela Palace Udaipur</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> Lake Pichola, **Udaipur**, Rajasthan, India.</p>
+                        <p class="hotel-feature">On **Lake Pichola** Shore (Romantic Views)</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** Not explicitly listed (Book via travel sites)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="family-hotels" class="hotel-category-section hidden">
+                <h3><i class="fa fa-people-roof"></i> Family Destinations - Premium Resorts</h3>
+                <div class="hotel-grid">
+                    <div class="hotel-card" data-city="Orlando">
+                        <h4>Waldorf Astoria Orlando</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> 14200 Bonnet Creek Resort Ln, **Orlando**, FL, USA.</p>
+                        <p class="hotel-feature">Official Walt **Disney World** Hotel</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** +1 407-597-5500 (General)</p>
+                    </div>
+
+                    <div class="hotel-card" data-city="Orlando">
+                        <h4>Signia by Hilton Orlando</h4>
+                        <p class="hotel-address"><i class="fa fa-location-dot"></i> 14100 Bonnet Creek Resort Ln, **Orlando**, FL, USA.</p>
+                        <p class="hotel-feature">Official Walt **Disney World** Hotel</p>
+                        <p class="hotel-contact"><i class="fa fa-phone"></i> **Tel:** +1 407-597-5500 (General)</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Wayfare. All rights reserved. Hotel data for listing purposes only.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="hotels-script.js"></script>
+</body>
+</html>
